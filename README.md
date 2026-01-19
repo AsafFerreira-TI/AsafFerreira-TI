@@ -1,16 +1,23 @@
-## Hi there 👋
+# Olá, sou Asaf Ferreira 👋
 
-<!--
-**AsafFerreira-TI/AsafFerreira-TI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim: 
+ Sou um estudante de Desenvolvimento de Sistemas, focado primeiramente em aprimorar minhas skills profissionais
+e aprimorar o meu trabalho 💼 <br>
+ Estou em busca da primeira experiência profissional voltada à área de TI 🧑‍💻 <br>
+ Aberto à novas oportunidades de trabalho a qualquer momento 🚀 <br>
 
-Here are some ideas to get you started:
+## 💻 Tecnologias e Frameworks: 
+<div>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" width="50px" height="50px" margin-right="10px"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="50px" height="50px" margin-right="10px"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="50px" height="50px" margin-right="10px"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" width="50px" height="50px" margin-right="10px"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" width="60px" height="60px" margin-right="10px"/>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📞 Contato: 
+
+✉️ E-mail: <br>
+ ti.asaf.ferreira@gmail.com <br><br>
+💼 LinkedIn: <br>
+ https://www.linkedin.com/in/ti-asaf-ferreira/ <br><br>
